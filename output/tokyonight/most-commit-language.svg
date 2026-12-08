@@ -8,12 +8,12 @@
   <rect x="20" y="87" width="10" height="10" fill="#663399" stroke="#1a1b27" stroke-width="1"/>
   <text x="36" y="95" font-size="11" fill="#38bdae">CSS 17%</text>
   <rect x="20" y="107" width="10" height="10" fill="#3178c6" stroke="#1a1b27" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#38bdae">TypeScript 7%</text>
+  <text x="36" y="115" font-size="11" fill="#38bdae">TypeScript 8%</text>
   <rect x="20" y="127" width="10" height="10" fill="#c6538c" stroke="#1a1b27" stroke-width="1"/>
   <text x="36" y="135" font-size="11" fill="#38bdae">SCSS &lt;1%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 1 1 228.84,160.77 L238.46,137.69 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#f1e05a" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M228.84,160.77 A55.00,55.00 0 0 1 195.01,108.96 L220.01,109.43 A30.00,30.00 0 0 0 238.46,137.69 Z" fill="#e34c26" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M195.01,108.96 A55.00,55.00 0 0 1 225.75,60.64 L236.77,83.07 A30.00,30.00 0 0 0 220.01,109.43 Z" fill="#663399" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M225.75,60.64 A55.00,55.00 0 0 1 249.72,55.00 L249.85,80.00 A30.00,30.00 0 0 0 236.77,83.07 Z" fill="#3178c6" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M249.72,55.00 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 249.85,80.00 Z" fill="#c6538c" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M250.00,55.00 A55.00,55.00 0 1 1 230.19,161.31 L239.19,137.99 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#f1e05a" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M230.19,161.31 A55.00,55.00 0 0 1 195.01,110.89 L220.00,110.48 A30.00,30.00 0 0 0 239.19,137.99 Z" fill="#e34c26" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M195.01,110.89 A55.00,55.00 0 0 1 224.06,61.50 L235.85,83.55 A30.00,30.00 0 0 0 220.00,110.48 Z" fill="#663399" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M224.06,61.50 A55.00,55.00 0 0 1 249.73,55.00 L249.85,80.00 A30.00,30.00 0 0 0 235.85,83.55 Z" fill="#3178c6" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M249.73,55.00 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 249.85,80.00 Z" fill="#c6538c" stroke="#1a1b27" stroke-width="1.5"/>
 </svg>

@@ -58,8 +58,8 @@
   <circle cx="78" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
   <circle cx="90" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
   <circle cx="102" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
-  <circle cx="114" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
-  <circle cx="126" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
+  <circle cx="114" cy="82" r="1.50" fill="#bf91f3"><title>Tue 06:00 — 1</title></circle>
+  <circle cx="126" cy="82" r="1.50" fill="#bf91f3"><title>Tue 07:00 — 1</title></circle>
   <circle cx="138" cy="82" r="1.50" fill="#bf91f3"><title>Tue 08:00 — 1</title></circle>
   <circle cx="150" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
   <circle cx="162" cy="82" r="1" fill="#bf91f3" fill-opacity="0.35"/>
