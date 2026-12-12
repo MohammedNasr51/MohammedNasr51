@@ -8,12 +8,12 @@
   <rect x="20" y="87" width="10" height="10" fill="#663399" stroke="#1a1b27" stroke-width="1"/>
   <text x="36" y="95" font-size="11" fill="#38bdae">CSS 17%</text>
   <rect x="20" y="107" width="10" height="10" fill="#3178c6" stroke="#1a1b27" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#38bdae">TypeScript 8%</text>
+  <text x="36" y="115" font-size="11" fill="#38bdae">TypeScript 9%</text>
   <rect x="20" y="127" width="10" height="10" fill="#c6538c" stroke="#1a1b27" stroke-width="1"/>
   <text x="36" y="135" font-size="11" fill="#38bdae">SCSS &lt;1%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 1 1 231.54,161.81 L239.93,138.26 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#f1e05a" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M231.54,161.81 A55.00,55.00 0 0 1 195.07,112.80 L220.04,111.53 A30.00,30.00 0 0 0 239.93,138.26 Z" fill="#e34c26" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M195.07,112.80 A55.00,55.00 0 0 1 222.57,62.33 L235.04,84.00 A30.00,30.00 0 0 0 220.04,111.53 Z" fill="#663399" stroke="#1a1b27" stroke-width="1.5"/>
-  <path d="M222.57,62.33 A55.00,55.00 0 0 1 249.73,55.00 L249.85,80.00 A30.00,30.00 0 0 0 235.04,84.00 Z" fill="#3178c6" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M250.00,55.00 A55.00,55.00 0 1 1 232.21,162.04 L240.30,138.39 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#f1e05a" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M232.21,162.04 A55.00,55.00 0 0 1 195.13,113.74 L220.07,112.04 A30.00,30.00 0 0 0 240.30,138.39 Z" fill="#e34c26" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M195.13,113.74 A55.00,55.00 0 0 1 221.74,62.81 L234.59,84.26 A30.00,30.00 0 0 0 220.07,112.04 Z" fill="#663399" stroke="#1a1b27" stroke-width="1.5"/>
+  <path d="M221.74,62.81 A55.00,55.00 0 0 1 249.73,55.00 L249.85,80.00 A30.00,30.00 0 0 0 234.59,84.26 Z" fill="#3178c6" stroke="#1a1b27" stroke-width="1.5"/>
   <path d="M249.73,55.00 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 249.85,80.00 Z" fill="#c6538c" stroke="#1a1b27" stroke-width="1.5"/>
 </svg>
