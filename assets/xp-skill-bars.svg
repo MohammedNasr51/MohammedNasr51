@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" width="920" height="278" role="img" aria-label="RPG Skill Tree XP Bars">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B161C"/>
+    </linearGradient>
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#7B61FF"/>
+    </linearGradient>
+    <linearGradient id="barPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B61FF"/>
+      <stop offset="100%" stop-color="#FF0080"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#00F5A0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="274" rx="14" fill="url(#cardBg)" stroke="#1E313D" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="15" font-weight="700" fill="#00F5A0" letter-spacing="2">SKILL_TREE // XP TELEMETRY</text>
+  <text x="888" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="12" fill="#8B9FB3">70 REPOS • EST. 2022</text>
+  <line x1="32" y1="52" x2="888" y2="52" stroke="#1E313D" stroke-width="1"/>
+
+  <g font-family="'JetBrains Mono', 'Consolas', monospace" font-size="14">
+    <!-- Row 1: JavaScript (ES6+) — 24 own repos -->
+    <text x="32" y="88" fill="#E6F4F1" font-weight="700">JavaScript (24 repos)</text>
+    <rect x="255" y="75" width="535" height="14" rx="7" fill="#13222B"/>
+    <rect x="255" y="75" width="0" height="14" rx="7" fill="url(#barGreen)">
+      <animate attributeName="width" from="0" to="503" dur="1.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    </rect>
+    <text x="888" y="88" text-anchor="end" fill="#00F5A0" font-weight="700">94%</text>
+
+    <!-- Row 2: HTML5 & CSS3 — 16 own repos (12 CSS + 4 HTML) -->
+    <text x="32" y="124" fill="#E6F4F1" font-weight="700">HTML5 &amp; CSS3 (16)</text>
+    <rect x="255" y="111" width="535" height="14" rx="7" fill="#13222B"/>
+    <rect x="255" y="111" width="0" height="14" rx="7" fill="url(#barGold)">
+      <animate attributeName="width" from="0" to="492" dur="1.5s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    </rect>
+    <text x="888" y="124" text-anchor="end" fill="#FFD166" font-weight="700">92%</text>
+
+    <!-- Row 3: React & TypeScript -->
+    <text x="32" y="160" fill="#E6F4F1" font-weight="700">React &amp; TypeScript</text>
+    <rect x="255" y="147" width="535" height="14" rx="7" fill="#13222B"/>
+    <rect x="255" y="147" width="0" height="14" rx="7" fill="url(#barCyan)">
+      <animate attributeName="width" from="0" to="481" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    </rect>
+    <text x="888" y="160" text-anchor="end" fill="#00D9FF" font-weight="700">90%</text>
+
+    <!-- Row 4: Node / Express / Mongo -->
+    <text x="32" y="196" fill="#E6F4F1" font-weight="700">Node / Express / DB</text>
+    <rect x="255" y="183" width="535" height="14" rx="7" fill="#13222B"/>
+    <rect x="255" y="183" width="0" height="14" rx="7" fill="url(#barPink)">
+      <animate attributeName="width" from="0" to="428" dur="1.7s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    </rect>
+    <text x="888" y="196" text-anchor="end" fill="#FF66B2" font-weight="700">80%</text>
+
+    <!-- Row 5: PHP / Laravel — 6 own repos -->
+    <text x="32" y="232" fill="#E6F4F1" font-weight="700">PHP &amp; Laravel (6)</text>
+    <rect x="255" y="219" width="535" height="14" rx="7" fill="#13222B"/>
+    <rect x="255" y="219" width="0" height="14" rx="7" fill="url(#barGreen)">
+      <animate attributeName="width" from="0" to="406" dur="1.8s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
+    </rect>
+    <text x="888" y="232" text-anchor="end" fill="#00F5A0" font-weight="700">76%</text>
+  </g>
+</svg>
