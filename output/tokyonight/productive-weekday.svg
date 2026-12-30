@@ -19,9 +19,9 @@
   <text x="53.14" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">Sun</text>
   <rect x="77.29" y="98.90" width="36.29" height="56.10" rx="2" fill="#745b97"><title>Mon — 51 commits</title></rect>
   <text x="95.43" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">Mon</text>
-  <rect x="119.57" y="112.10" width="36.29" height="42.90" rx="2" fill="#745b97"><title>Tue — 39 commits</title></rect>
+  <rect x="119.57" y="111.00" width="36.29" height="44.00" rx="2" fill="#745b97"><title>Tue — 40 commits</title></rect>
   <text x="137.71" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">Tue</text>
-  <rect x="161.86" y="63.70" width="36.29" height="91.30" rx="2" fill="#bf91f3"><title>Wed — 83 commits</title></rect>
+  <rect x="161.86" y="53.80" width="36.29" height="101.20" rx="2" fill="#bf91f3"><title>Wed — 92 commits</title></rect>
   <text x="180.00" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">Wed</text>
   <rect x="204.14" y="126.40" width="36.29" height="28.60" rx="2" fill="#745b97"><title>Thu — 26 commits</title></rect>
   <text x="222.29" y="169" font-size="10" fill="#bf91f3" text-anchor="middle">Thu</text>
