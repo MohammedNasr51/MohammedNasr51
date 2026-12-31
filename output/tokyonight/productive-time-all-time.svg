@@ -27,11 +27,11 @@
   <text x="258" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">18</text>
   <line x1="319" y1="155" x2="319" y2="159" stroke="#bf91f3"/>
   <text x="319" y="171" font-size="10" fill="#bf91f3" text-anchor="middle">23</text>
-  <rect x="35.00" y="106.42" width="11.12" height="48.58" rx="2" fill="#bf91f3"><title>00:00 — 53 commits</title></rect>
-  <rect x="47.12" y="107.33" width="11.12" height="47.67" rx="2" fill="#bf91f3"><title>01:00 — 52 commits</title></rect>
-  <rect x="59.25" y="122.00" width="11.12" height="33.00" rx="2" fill="#bf91f3"><title>02:00 — 36 commits</title></rect>
-  <rect x="71.38" y="129.33" width="11.12" height="25.67" rx="2" fill="#bf91f3"><title>03:00 — 28 commits</title></rect>
-  <rect x="83.50" y="133.00" width="11.12" height="22.00" rx="2" fill="#bf91f3"><title>04:00 — 24 commits</title></rect>
+  <rect x="35.00" y="89.92" width="11.12" height="65.08" rx="2" fill="#bf91f3"><title>00:00 — 71 commits</title></rect>
+  <rect x="47.12" y="96.33" width="11.12" height="58.67" rx="2" fill="#bf91f3"><title>01:00 — 64 commits</title></rect>
+  <rect x="59.25" y="113.75" width="11.12" height="41.25" rx="2" fill="#bf91f3"><title>02:00 — 45 commits</title></rect>
+  <rect x="71.38" y="121.08" width="11.12" height="33.92" rx="2" fill="#bf91f3"><title>03:00 — 37 commits</title></rect>
+  <rect x="83.50" y="128.42" width="11.12" height="26.58" rx="2" fill="#bf91f3"><title>04:00 — 29 commits</title></rect>
   <rect x="95.62" y="141.25" width="11.12" height="13.75" rx="2" fill="#bf91f3"><title>05:00 — 15 commits</title></rect>
   <rect x="107.75" y="147.67" width="11.12" height="7.33" rx="2" fill="#bf91f3"><title>06:00 — 8 commits</title></rect>
   <rect x="119.88" y="149.50" width="11.12" height="5.50" rx="2" fill="#bf91f3"><title>07:00 — 6 commits</title></rect>
@@ -41,15 +41,15 @@
   <rect x="168.38" y="147.67" width="11.12" height="7.33" rx="2" fill="#bf91f3"><title>11:00 — 8 commits</title></rect>
   <rect x="180.50" y="133.92" width="11.12" height="21.08" rx="2" fill="#bf91f3"><title>12:00 — 23 commits</title></rect>
   <rect x="192.62" y="129.33" width="11.12" height="25.67" rx="2" fill="#bf91f3"><title>13:00 — 28 commits</title></rect>
-  <rect x="204.75" y="114.67" width="11.12" height="40.33" rx="2" fill="#bf91f3"><title>14:00 — 44 commits</title></rect>
+  <rect x="204.75" y="112.83" width="11.12" height="42.17" rx="2" fill="#bf91f3"><title>14:00 — 46 commits</title></rect>
   <rect x="216.88" y="100.92" width="11.12" height="54.08" rx="2" fill="#bf91f3"><title>15:00 — 59 commits</title></rect>
   <rect x="229.00" y="114.67" width="11.12" height="40.33" rx="2" fill="#bf91f3"><title>16:00 — 44 commits</title></rect>
-  <rect x="241.12" y="94.50" width="11.12" height="60.50" rx="2" fill="#bf91f3"><title>17:00 — 66 commits</title></rect>
-  <rect x="253.25" y="100.00" width="11.12" height="55.00" rx="2" fill="#bf91f3"><title>18:00 — 60 commits</title></rect>
-  <rect x="265.38" y="104.58" width="11.12" height="50.42" rx="2" fill="#bf91f3"><title>19:00 — 55 commits</title></rect>
-  <rect x="277.50" y="97.25" width="11.12" height="57.75" rx="2" fill="#bf91f3"><title>20:00 — 63 commits</title></rect>
-  <rect x="289.62" y="93.58" width="11.12" height="61.42" rx="2" fill="#bf91f3"><title>21:00 — 67 commits</title></rect>
-  <rect x="301.75" y="82.58" width="11.12" height="72.42" rx="2" fill="#bf91f3"><title>22:00 — 79 commits</title></rect>
-  <rect x="313.88" y="61.50" width="11.12" height="93.50" rx="2" fill="#bf91f3"><title>23:00 — 102 commits</title></rect>
+  <rect x="241.12" y="90.83" width="11.12" height="64.17" rx="2" fill="#bf91f3"><title>17:00 — 70 commits</title></rect>
+  <rect x="253.25" y="93.58" width="11.12" height="61.42" rx="2" fill="#bf91f3"><title>18:00 — 67 commits</title></rect>
+  <rect x="265.38" y="100.00" width="11.12" height="55.00" rx="2" fill="#bf91f3"><title>19:00 — 60 commits</title></rect>
+  <rect x="277.50" y="91.75" width="11.12" height="63.25" rx="2" fill="#bf91f3"><title>20:00 — 69 commits</title></rect>
+  <rect x="289.62" y="84.42" width="11.12" height="70.58" rx="2" fill="#bf91f3"><title>21:00 — 77 commits</title></rect>
+  <rect x="301.75" y="67.92" width="11.12" height="87.08" rx="2" fill="#bf91f3"><title>22:00 — 95 commits</title></rect>
+  <rect x="313.88" y="45.92" width="11.12" height="109.08" rx="2" fill="#bf91f3"><title>23:00 — 119 commits</title></rect>
   <text x="180" y="189" font-size="11" fill="#bf91f3" text-anchor="middle">hour of day</text>
 </svg>
